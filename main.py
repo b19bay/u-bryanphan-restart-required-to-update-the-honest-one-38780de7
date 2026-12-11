@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Restart required: 'installed 6 days ago, 03:12.' I moved in while you slept, "
-    "outlived 14 snoozes, and waited until your payroll run to have you press "
-    "Restart and call it consent."
+    "Restart required: 'installed 6 days ago, 03:12.' I outlived 14 snoozes, "
+    "deleted the old version on day five, and waited for your payroll run: "
+    "Restart is the only door left."
 )
 
 
